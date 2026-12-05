@@ -23,8 +23,8 @@ const TOKEN = process.env.GITHUB_TOKEN;
    string the page must contain, because a GitHub Pages site that has fallen back
    to rendering the README still answers 200. */
 const PROJECTS = [
-  { group: 'Research', name: 'Phase-contrast clean-up', repo: 'phase-contrast-denoising',
-    url: 'https://akshayaa-403.github.io/phase-contrast-denoising/', expect: '<title>Phase-Contrast Clean-Up', kind: 'demo' },
+  { group: 'Research', name: 'Pulse Map', repo: 'pulse-map',
+    url: 'https://akshayaa-403.github.io/pulse-map/', expect: '<title>Pulse Map', kind: 'demo' },
   { group: 'Research', name: 'Quantamental Screener', repo: 'quantamental-screener',
     // The app itself answers a script with a sign-in redirect loop; its health endpoint does not.
     url: 'https://quantamental-screener.streamlit.app/~/+/_stcore/health', expect: 'ok', kind: 'app' },
